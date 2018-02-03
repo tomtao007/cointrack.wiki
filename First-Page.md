@@ -1,2 +1,2 @@
 Welcome to the cointrack wiki!
-![](https://themerkle.com/bitcoin-may-still-see-a-blockchain-split-on-august-1st/)
+![](https://themerkle.com/wp-content/uploads/2017/07/shutterstock_608089037.jpg)
